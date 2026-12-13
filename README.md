@@ -14,7 +14,7 @@ Imaget heter `sp-spregulering` som repoet, men Nais-applikasjonen heter av histo
 
 ## Integrasjoner
 
-- **Mottar** beregninger og grunnbeløp fra Spleis, tidshendelser fra [sprute](https://github.com/navikt/helse-sprute) og manuelle kommandoer fra Spout på rapiden.
+- **Mottar** beregninger og grunnbeløp fra Spleis, tidshendelser fra [sprute](https://github.com/navikt/sp-sprute) og manuelle kommandoer fra Spout på rapiden.
 - **Sender** `grunnbeløpsregulering` til Spleis og meldinger til Slack (via Spammer) på rapiden.
 
 ## Erfaringer fra 2026
